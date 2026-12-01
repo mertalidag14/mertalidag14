@@ -1,6 +1,6 @@
 # Selam, ben Mert Ali 👋
 
-Makine öğrenmesiyle uğraşıyorum. Veriden tahmin yapan modeller kuruyor, onları birbiriyle yarıştırıyor, işe yarayanı da herkesin deneyebileceği bir siteye koyuyorum. Bu aralar bir yandan da C öğreniyorum.
+Yazılımda tek bir dile takılı kalmıyorum 💻 Bütün programlama dillerini seviyorum ve hangisi işime yarıyorsa onu kullanıyorum. Şu sıralar en çok makine öğrenmesiyle uğraşıyorum: veriden tahmin yapan modeller kuruyor, onları birbiriyle yarıştırıyor, işe yarayanı da herkesin deneyebileceği bir siteye koyuyorum.
 
 ## 🚀 Projelerim
 
@@ -11,7 +11,7 @@ Makine öğrenmesiyle uğraşıyorum. Veriden tahmin yapan modeller kuruyor, onl
 
 ## 🛠️ Kullandığım Araçlar
 
-- 🐍 **Diller:** Python, C
+- 💻 **Diller:** Hepsini seviyorum! En çok Python ve C kullanıyorum, gerektiğinde başka dillere de geçiyorum
 - 🤖 **Veri ve makine öğrenmesi:** NumPy, pandas, scikit-learn, XGBoost, LightGBM, Matplotlib, Seaborn
 - 🌐 **Site ve yayına alma:** Streamlit, Docker, Render, GitHub Actions
 - 🧰 **Diğer:** Jupyter, VS Code, Git, Power BI
