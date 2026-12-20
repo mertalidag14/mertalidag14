@@ -1,6 +1,5 @@
 # Selam, ben Mert Ali 👋
-
-Yazılımda tek bir dile takılı kalmıyorum 💻 Bütün programlama dillerini seviyorum ve hangisi işime yarıyorsa onu kullanıyorum. Şu sıralar en çok makine öğrenmesiyle uğraşıyorum: veriden tahmin yapan modeller kuruyor, onları birbiriyle yarıştırıyor, işe yarayanı da herkesin deneyebileceği bir siteye koyuyorum.
+ Bütün programlama dilleriyle ilgileniyorum ve hangisi işime yarıyorsa onu kullanıyorum. Şu sıralar en çok makine öğrenmesiyle uğraşıyorum: veriden tahmin yapan modeller kuruyor, onları birbiriyle yarıştırıyor, işe yarayanı da herkesin deneyebileceği bir siteye koyuyorum.
 
 ## 🚀 Projelerim
 
