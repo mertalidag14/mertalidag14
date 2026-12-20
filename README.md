@@ -1,6 +1,5 @@
 # Selam, ben Mert Ali 👋
-👨‍💻 Bütün programlama dilleriyle ilgileniyorum ve hangisi işime yarıyorsa onu kullanıyorum. Şu sıralar en çok makine öğrenmesiyle uğraşıyorum: veriden tahmin yapan modeller kuruyor, onları birbiriyle yarıştırıyor, işe yarayanı da herkesin deneyebileceği bir siteye koyuyorum.
-
+👨‍💻Farklı programlama dilleriyle çalışıyorum. Şu anda makine öğrenmesine odaklanıyorum: tahmin modelleri geliştiriyor, karşılaştırıyor ve en iyi sonuç vereni kullanıma sunuyorum.
 ## 🚀 Projelerim
 
 | Proje | Ne yapıyor? |
